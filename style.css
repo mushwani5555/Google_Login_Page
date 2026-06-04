@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    
+}
+
+#email {
+    padding: 20px;
+    height: 2px;
+    width: 450px;
+    margin-top: 150px;
+    border-radius: 5px;
+}
+
+
+.f_email{
+    margin-top: 5px;
+    
+}
+
+.peragraph{
+    margin-top: 50px;
+}
+
+
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+.c_account{
+    display: flex;
+    justify-content: end;
+    gap: 40px;
+    margin-top: 50px;
+    
+}
+
+button{
+    border-radius: 50px;
+    width: 60px;
+    padding: 3px;
+    background-color: blue;
+    color: white;
+}
+
+
